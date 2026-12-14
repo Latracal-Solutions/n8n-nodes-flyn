@@ -71,11 +71,9 @@ export class FlynTrigger implements INodeType {
 				default: ['link.click'],
 				description: 'The Flyn events that should start this workflow',
 				options: [
-					{ name: 'Domain Verified', value: 'domain.verified', description: 'A custom domain finished verifying' },
 					{ name: 'Link Clicked', value: 'link.click', description: 'Someone opened one of your short links' },
 					{ name: 'Link Created', value: 'link.create', description: 'A new short link was created' },
 					{ name: 'Link Deleted', value: 'link.delete', description: 'A short link was deleted' },
-					{ name: 'Link Expired', value: 'link.expired', description: 'A short link passed its expiry date' },
 					{ name: 'Link Updated', value: 'link.update', description: 'An existing short link was changed' },
 				],
 			},

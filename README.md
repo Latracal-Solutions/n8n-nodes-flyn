@@ -47,8 +47,6 @@ Starts a workflow when something happens to a link. This is a real webhook rathe
 - Link Created
 - Link Updated
 - Link Deleted
-- Link Expired
-- Domain Verified
 
 The trigger registers a webhook with Flyn when you activate the workflow and removes it when you deactivate, so you do not have to manage subscriptions by hand.
 
